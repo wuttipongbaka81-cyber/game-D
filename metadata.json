@@ -1,0 +1,8 @@
+{
+  "name": "ตลาดน้ำมหาสนุก: พายเสิร์ฟสู้คลื่น",
+  "description": "เกมบริหารเวลาสุดปั่นบนผิวน้ำ พายเรือปรุงอาหารไทยและเสิร์ฟให้ลูกค้าทั้งสองฝั่งคลองท่ามกลางคลื่นลม เรือหางยาว ลูกค้า VIP และช่วงทัวร์ลง",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
